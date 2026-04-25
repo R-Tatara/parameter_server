@@ -1,0 +1,29 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging artifacts
+/.eggs/
+*.egg-info/
+/dist/
+
+# Test / lint caches
+/.pytest_cache/
+/.mypy_cache/
+/.ruff_cache/
+
+# Coverage
+.coverage
+.coverage.*
+/htmlcov/
+
+# IDE / editor metadata
+/.idea/
+/.vscode/
+AGENT.md
+.codex
+
+# OS metadata
+.DS_Store
+Thumbs.db
